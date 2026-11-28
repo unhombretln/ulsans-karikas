@@ -447,7 +447,7 @@ function allMatches(){
     const opp=[mt.homeId,mt.awayId].find(x=>x&&x!==team)||null;
     const home=OUR_NAME(r.home)!==OUR_NAME(r.away)?OUR_NAME(r.home):team===mt.homeId;
     const parts=(r.draw||"").split(/\s+–\s+/).filter((x,i,a)=>a.indexOf(x)===i);
-    out.push({mid,team,opp,home,date:r.date,time:r.time,court:S.courtByMid[mid]||null,venue:S.venueByMid[mid]||null,oppName:(home?r.away:r.home)||NAMES[opp]||null,stage:parts.slice(1).join(" · ")||null});
+    out.push({mid,team,opp,home,date:r.date,time:r.time,court:S.courtByMid[mid]||null,venue:S.venueByMid[mid]||null,oppName:(home?r.away:r.home)||NAMES[opp]||null,stage:parts.length>1?r.draw:null});
   }
   return out;
 }
@@ -671,7 +671,7 @@ function render(){
     else if(now>=end&&now.slice(0,10)===m.date){cls="past"}
     else if(now<start&&now.slice(0,10)===m.date&&!nextFound){nextFound=true;cls="is-next";badge=`<span class="badge next">${L.next}</span>`}
     const open=S.open.has(m.mid);
-    const stage=m.stage?`<small class="stage">${esc(m.stage)}</small>`:"";
+    const stage=m.stage?`<small class="stage">${esc(bracketName(m.stage,L))}</small>`:"";
     return `<div class="card game ${cls}" data-open="${open}"><button type="button" class="row" data-k="${m.mid}" data-opp="${m.opp}" aria-expanded="${open}"><span class="tblock"><span class="time">${m.time}</span>${m.court?`<span class="court">${L.court} ${esc(m.court)}</span>`:""}</span><span class="opp"><small>${L.vs}</small><b>${m.oppName?esc(m.oppName):L.prev}</b>${stage}${venueHTML(m.venue)}${badge}</span>${scorePill(m)}${CHEV}</button>${open?`<div class="detail">${gamesHTML(m,L)}${S.live?`<div class="sub">${L.lineup}</div>`:""}${rosterHTML(m.opp,L)}<a class="tslink" href="${TS+m.mid}" target="_blank" rel="noopener">${L.ts} ↗</a></div>`:""}</div>`;
   }).join("");
 }
