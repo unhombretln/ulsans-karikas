@@ -13,8 +13,10 @@ module.exports = async (req, res) => {
     const html = await fetchPage('teammatch.aspx?id=' + TOURNAMENT + '&match=' + id);
     const data = parseTeamMatch(html);
     if (req.query.meta) {
-      // Which two teams play: this does not change, so the CDN may keep it for 6 hours.
-      res.setHeader('Cache-Control', 'public, s-maxage=21600, stale-while-revalidate=3600');
+      // Which two teams play: once both are known this does not change, so the CDN may keep it for 6 hours.
+      // While one side is still open (winner of an earlier round), only for a minute.
+      const both = data.homeId && data.awayId;
+      res.setHeader('Cache-Control', both ? 'public, s-maxage=21600, stale-while-revalidate=3600' : 'public, s-maxage=60');
       return res.end(JSON.stringify({ ok: true, id: +id, homeId: data.homeId, awayId: data.awayId, date: data.date, time: data.time }));
     }
     const done = data.games.length > 0 && data.games.every(g => g.w);

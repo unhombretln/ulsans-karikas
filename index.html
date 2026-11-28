@@ -441,12 +441,13 @@ function allMatches(){
   for(const [mid,r] of Object.entries(S.res)){
     if(seen.has(mid))continue;
     const mt=S.meta[mid];if(!mt)continue;
-    let team,opp,home;
-    if(OUR_IDS.has(mt.homeId)){team=mt.homeId;opp=mt.awayId;home=true}
-    else if(OUR_IDS.has(mt.awayId)){team=mt.awayId;opp=mt.homeId;home=false}
-    else continue;
+    /* Until both sides are known the match page lists only one team, so its id says nothing about
+       home or away: the side comes from the team names of the club list, which are always fresh. */
+    const team=[mt.homeId,mt.awayId].find(x=>OUR_IDS.has(x));if(!team)continue;
+    const opp=[mt.homeId,mt.awayId].find(x=>x&&x!==team)||null;
+    const home=OUR_NAME(r.home)!==OUR_NAME(r.away)?OUR_NAME(r.home):team===mt.homeId;
     const parts=(r.draw||"").split(/\s+–\s+/).filter((x,i,a)=>a.indexOf(x)===i);
-    out.push({mid,team,opp,home,date:r.date,time:r.time,court:S.courtByMid[mid]||null,venue:S.venueByMid[mid]||null,oppName:NAMES[opp]||(home?r.away:r.home)||"?",stage:parts.slice(1).join(" · ")||null});
+    out.push({mid,team,opp,home,date:r.date,time:r.time,court:S.courtByMid[mid]||null,venue:S.venueByMid[mid]||null,oppName:(home?r.away:r.home)||NAMES[opp]||null,stage:parts.slice(1).join(" · ")||null});
   }
   return out;
 }
@@ -496,7 +497,7 @@ async function loadResults(){
   }catch(e){if(S.live)S.err=true;else S.live=false}
   /* matches the page does not know yet: ask which teams play (cached on the server for hours) */
   const known=new Set(MATCHES.map(m=>String(m[4])));
-  const missing=Object.keys(S.res).filter(mid=>!known.has(mid)&&!S.meta[mid]);
+  const missing=Object.keys(S.res).filter(mid=>!known.has(mid)&&!(S.meta[mid]&&S.meta[mid].homeId&&S.meta[mid].awayId));
   await Promise.all(missing.map(async mid=>{try{const j=await getJSON("/api/match?meta=1&id="+mid);if(j.ok)S.meta[mid]=j}catch(e){}}));
   render();
 }
@@ -671,7 +672,7 @@ function render(){
     else if(now<start&&now.slice(0,10)===m.date&&!nextFound){nextFound=true;cls="is-next";badge=`<span class="badge next">${L.next}</span>`}
     const open=S.open.has(m.mid);
     const stage=m.stage?`<small class="stage">${esc(m.stage)}</small>`:"";
-    return `<div class="card game ${cls}" data-open="${open}"><button type="button" class="row" data-k="${m.mid}" data-opp="${m.opp}" aria-expanded="${open}"><span class="tblock"><span class="time">${m.time}</span>${m.court?`<span class="court">${L.court} ${esc(m.court)}</span>`:""}</span><span class="opp"><small>${L.vs}</small><b>${esc(m.oppName)}</b>${stage}${venueHTML(m.venue)}${badge}</span>${scorePill(m)}${CHEV}</button>${open?`<div class="detail">${gamesHTML(m,L)}${S.live?`<div class="sub">${L.lineup}</div>`:""}${rosterHTML(m.opp,L)}<a class="tslink" href="${TS+m.mid}" target="_blank" rel="noopener">${L.ts} ↗</a></div>`:""}</div>`;
+    return `<div class="card game ${cls}" data-open="${open}"><button type="button" class="row" data-k="${m.mid}" data-opp="${m.opp}" aria-expanded="${open}"><span class="tblock"><span class="time">${m.time}</span>${m.court?`<span class="court">${L.court} ${esc(m.court)}</span>`:""}</span><span class="opp"><small>${L.vs}</small><b>${m.oppName?esc(m.oppName):L.prev}</b>${stage}${venueHTML(m.venue)}${badge}</span>${scorePill(m)}${CHEV}</button>${open?`<div class="detail">${gamesHTML(m,L)}${S.live?`<div class="sub">${L.lineup}</div>`:""}${rosterHTML(m.opp,L)}<a class="tslink" href="${TS+m.mid}" target="_blank" rel="noopener">${L.ts} ↗</a></div>`:""}</div>`;
   }).join("");
 }
 
