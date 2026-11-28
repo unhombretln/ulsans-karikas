@@ -84,6 +84,8 @@ select{appearance:none;-webkit-appearance:none;width:100%;font:600 17px/1.2 var(
 .game.is-now .time,.game.is-next .time{color:var(--coral)}
 .game.past .time{color:var(--muted)}
 .tblock{display:flex;flex-direction:column;align-items:flex-start;gap:3px;min-width:66px;flex:none}
+.tblock{max-width:40%}
+.tblock .court{white-space:normal;overflow-wrap:anywhere;line-height:1.2}
 .court{font:600 16px/1.1 var(--f-body);color:var(--fg);background:var(--surface-2);padding:4px 7px;border-radius:6px;white-space:nowrap}
 .optnote{font-size:13.5px;color:var(--muted);margin:0}
 .opt{display:grid;grid-template-columns:44px minmax(0,1fr);gap:12px;padding:13px 14px;align-items:start}
@@ -434,7 +436,7 @@ function allMatches(){
   const out=[],seen=new Set();
   for(const m of MATCHES){
     const r=S.res[m[4]];seen.add(String(m[4]));
-    out.push({mid:String(m[4]),team:m[0],opp:m[3],home:!!m[5],date:(r&&r.date)||m[1],time:(r&&r.time)||m[2],court:S.courtByMid[m[4]]||m[6]||null,venue:S.venueByMid[m[4]]||(OURS.find(x=>x.id===m[0]).lg==="2"?"Tehvandi":"Kääriku"),oppName:NAMES[m[3]],stage:null});
+    out.push({mid:String(m[4]),team:m[0],opp:m[3],home:!!m[5],date:(r&&r.date)||m[1],time:(r&&r.time)||m[2],court:S.courtByMid[m[4]]||null,venue:S.venueByMid[m[4]]||(OURS.find(x=>x.id===m[0]).lg==="2"?"Tehvandi":"Kääriku"),oppName:NAMES[m[3]],stage:null});
   }
   for(const [mid,r] of Object.entries(S.res)){
     if(seen.has(mid))continue;
@@ -609,7 +611,7 @@ function renderAll(L){
   if(box){lb.className="livebar"+(box.ok===false?" err":"");lb.textContent=box.ok===false?L.aErr:L.aHint+(box.fetched?" · "+L.upd+" "+tallinnTime(box.fetched):"")}
   if(!box||!box.matches){out.innerHTML=S.live===false?`<div class="card empty">${L.aErr}</div>`:`<p class="note">${L.loading}</p>`;return}
   const list=box.matches.filter(m=>{const lg=drawLabel(m.draw,L).league;return !S.league||lg===S.league})
-    .sort((a,b)=>(a.time||"").localeCompare(b.time||"")||LEAGUES.indexOf(drawLabel(a.draw,L).league)-LEAGUES.indexOf(drawLabel(b.draw,L).league)||(+a.court||0)-(+b.court||0));
+    .sort((a,b)=>(a.time||"").localeCompare(b.time||"")||LEAGUES.indexOf(drawLabel(a.draw,L).league)-LEAGUES.indexOf(drawLabel(b.draw,L).league)||String(a.court||"").localeCompare(String(b.court||""),undefined,{numeric:true}));
   if(!list.length){out.innerHTML=`<div class="card empty">${S.aday===ADAYS[2]&&!box.matches.length?L.aSun:L.aNone}</div>`;return}
   const now=nowTallinn(),groups=[];
   list.forEach(m=>{const g=groups[groups.length-1];if(g&&g.time===m.time)g.items.push(m);else groups.push({time:m.time,items:[m]})});
