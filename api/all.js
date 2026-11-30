@@ -17,6 +17,10 @@ module.exports = async (req, res) => {
     const matches = parseMatchList(html, ISO(DAYS[day]));
     res.setHeader('Cache-Control', 'public, s-maxage=60, stale-while-revalidate=60');
     const out = { ok: true, day: +day, fetched: new Date().toISOString(), count: matches.length, matches };
+    if (req.query.row) {
+      const i = html.indexOf('match=' + req.query.row + '"');
+      out.row = i >= 0 ? html.slice(html.lastIndexOf('<tr', i), html.indexOf('</tr>', i) + 5) : null;
+    }
     if (req.query.debug) {
       const t = html.indexOf('<table class="ruler matches');
       out.title = (html.match(/<title>([^<]*)/) || [])[1];
