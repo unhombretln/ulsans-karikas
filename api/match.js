@@ -23,7 +23,10 @@ module.exports = async (req, res) => {
     // A finished match does not change, so it can be cached for an hour; a running one for a minute.
     res.setHeader('Cache-Control', done ? 'public, s-maxage=3600' : 'public, s-maxage=60, stale-while-revalidate=60');
     const out = { ok: true, id: +id, fetched: new Date().toISOString(), done, ...data };
-    if (req.query.debug) {
+    if (req.query.debug === 'html') {
+      const t = html.indexOf('Match overview');
+      out.html = t >= 0 ? html.slice(t, t + 12000) : null;
+    } else if (req.query.debug) {
       const t = html.indexOf('Match overview');
       out.raw = t >= 0 ? text(html.slice(t, html.indexOf('</table>', t))).split('\n') : null;
     }
