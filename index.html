@@ -455,6 +455,13 @@ function phoneLang(){
   return "en";
 }
 const DAY1="2026-11-28",DAY2="2026-11-29";
+/* Results the tournament site has wrong (reported to the organisers, not fixed there): our corrected score,
+   home team first. The games of such a match are not shown, their real scores are not known. */
+const FIXES={"649":{score:[96,100]}}; // Rahvaliiga, 9th place: Ulsans II – Võru II
+const TX5={et:{fixed:"Parandatud käsitsi: turniiri lehel on selle kohtumise tulemus vale."},
+  ru:{fixed:"Исправлено вручную: на сайте турнира у этого матча неверный результат."},
+  en:{fixed:"Corrected by hand: the tournament site shows a wrong result for this match."}};
+Object.keys(TX5).forEach(l=>Object.assign(T[l],TX5[l]));
 const ADAYS=["2026-11-27","2026-11-28","2026-11-29"];
 const S={lang:store.get("lang")||phoneLang(),team:+store.get("team")||45,day:1,open:new Set(),
   live:null,err:false,res:{},det:{},meta:{},teams:{},fetched:null,version:null,draws:null,courtByMid:{},venueByMid:{},
@@ -536,6 +543,7 @@ function gamesHTML(m,L){
   if(!S.live)return "";
   const d=S.det[m.mid];
   if(!d)return `<p class="note">${L.loading}</p>`;
+  if(d.fixed)return `<p class="note">${L.fixed}</p>`;
   const played=(d.games||[]).filter(g=>g.sets.length||g.note);
   if(!played.length)return `<p class="note">${L.noRes}</p>`;
   return '<div class="gms">'+d.games.map(g=>{
@@ -552,7 +560,7 @@ async function loadResults(){
   try{
     const j=await getJSON("/api/results");
     S.live=true;
-    if(j.ok){S.err=false;S.res=j.matches||{};S.fetched=j.fetched;
+    if(j.ok){S.err=false;S.res=j.matches||{};S.fetched=j.fetched;Object.keys(FIXES).forEach(k=>{if(S.res[k])S.res[k].score=FIXES[k].score});
       if(j.version){
         const mine=/^[0-9a-f]{7,}$/.test(BUILD)?BUILD:S.version;
         if(mine&&j.version!==mine)return reloadForUpdate(j.version);
@@ -576,7 +584,7 @@ async function loadDraws(){
 let drawsTick=0;
 async function loadDetail(mid){
   if(!S.live)return;
-  try{const j=await getJSON("/api/match?id="+mid);if(j.ok)S.det[mid]=j}catch(e){}
+  try{const j=await getJSON("/api/match?id="+mid);if(j.ok){if(FIXES[mid]){j.games=[];j.fixed=true;j.done=true}S.det[mid]=j}}catch(e){}
   render();
 }
 async function loadTeam(id){
@@ -588,6 +596,7 @@ async function loadAll(day){
   if(!S.live)return;
   try{
     const j=await getJSON("/api/all?day="+day.slice(8));
+    if(j.ok)(j.matches||[]).forEach(m=>{if(FIXES[m.mid])m.score=FIXES[m.mid].score});
     S.all[day]=j.ok?{ok:true,matches:j.matches||[],fetched:j.fetched}:{...(S.all[day]||{}),ok:false};
   }catch(e){S.all[day]={...(S.all[day]||{}),ok:false}}
   render();
@@ -699,6 +708,7 @@ function drawLabel(d,L){
 function allGamesHTML(mid,L){
   const d=S.det[mid];
   if(!d)return `<p class="note">${L.loading}</p>`;
+  if(d.fixed)return `<p class="note">${L.fixed}</p>`;
   const played=(d.games||[]).filter(g=>g.sets.length||g.note);
   if(!played.length)return `<p class="note">${L.noRes}</p>`;
   return '<div class="gms">'+d.games.map(g=>{
@@ -895,7 +905,7 @@ function statsTeams(L,SL){
     const open=S.st.open.has(t.id);
     const grp=t.grp?` · ${SL.grp} ${t.grp}`:"";
     const det=!open?"":`<div class="sdet"><p class="st-h">${SL.matches}</p><div>${ms.map(m=>{const home=m.h===t.id,o=home?m.a:m.h,[a,b]=home?[m.hs,m.as]:[m.as,m.hs];
-        return `<div class="mrow"><span class="when">${SL.dshort[m.date]} ${m.time}</span><span class="what">${esc(tname(o))}<small>${esc(stageLabel(m,L,SL))}${m.note?" · "+SL.wo:""}</small></span>${resPill(a,b,a>b)}</div>`}).join("")}</div>
+        return `<div class="mrow"><span class="when">${SL.dshort[m.date]} ${m.time}</span><span class="what">${esc(tname(o))}<small>${esc(stageLabel(m,L,SL))}${m.note==="fixed"?"<br>"+L.fixed:m.note?" · "+SL.wo:""}</small></span>${resPill(a,b,a>b)}</div>`}).join("")}</div>
       <p class="st-h">${SL.who}</p><div class="tscroll"><table class="tbl"><thead><tr><th>${SL.player}</th><th>${SL.played}</th><th>${SL.wl}</th></tr></thead><tbody>${
         Object.entries(who).sort((a,b)=>b[1].n-a[1].n||pname(a[0]).localeCompare(pname(b[0]))).map(([p,o])=>`<tr><td>${plink(p)}<span class="sub">${X.d.events.filter(e=>o.ev[e]).map(e=>`${L.ev[e]} ${o.ev[e]}`).join(" · ")}</span></td><td>${o.n}</td><td>${o.w}–${o.n-o.w}</td></tr>`).join("")}</tbody></table></div></div>`;
     return `<div class="card stt" data-open="${open}"><button type="button" class="row" data-tm="${t.id}" aria-expanded="${open}"><h3><span>${esc(t.name)}</span>${CHEV}</h3><div class="meta"><span class="chip league">${lgName(t.lg,L)}</span>${t.grp?`<span class="chip">${SL.grp} ${t.grp}</span>`:""}</div>

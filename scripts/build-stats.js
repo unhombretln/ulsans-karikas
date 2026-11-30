@@ -7,6 +7,9 @@ const src = require('../data/klubide-karikas-2026.json');
 const LEAGUES = ['Meistriliiga', 'Esiliiga', '2.liiga', '3.liiga', 'Rahvaliiga'];
 const EVENTS = ['WS', 'MS', 'WD', 'MD', 'XD'];
 const parts = d => d.split(' – ');
+// Results the tournament site has wrong (reported to the organisers): corrected team score, home first.
+// The games of such a match are left out, their real scores are not known. Keep in sync with FIXES in index.html.
+const FIXES = { 649: [96, 100] }; // Rahvaliiga, match for 9th place: Ulsans II – Võru II
 
 const teams = new Map(), players = new Map();
 const matches = [], games = [];
@@ -20,7 +23,10 @@ for (const m of sorted) {
     if (g) t.grp = g[1];
     teams.set(id, t);
   }
-  matches.push([m.mid, m.date, m.time, stage, m.homeId, m.awayId, m.score ? m.score[0] : null, m.score ? m.score[1] : null, m.note || '']);
+  const fix = FIXES[m.mid];
+  const sc = fix || m.score;
+  matches.push([m.mid, m.date, m.time, stage, m.homeId, m.awayId, sc ? sc[0] : null, sc ? sc[1] : null, fix ? 'fixed' : m.note || '']);
+  if (fix) continue;
   for (const g of m.games || []) {
     if (!g.sets.length) continue;
     g.h.forEach((n, i) => players.set(g.hid[i], [g.hid[i], n, m.homeId]));
