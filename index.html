@@ -172,6 +172,65 @@ footer a{color:var(--cyan)}
 html{-webkit-text-size-adjust:100%}
 body{margin:0}
 [hidden]{display:none!important}
+/* Results tab ("Итоги"): sub-tabs, team cards, player profile, event-level gap */
+.modes.three{grid-template-columns:1fr 1fr 1fr;gap:8px}
+.modes.three .mode{font-size:15px;padding:8px 6px}
+.stabs{grid-template-columns:1fr 1fr 1fr}
+.stabs button{font-size:14.5px;padding:10px 4px}
+.sintro{font-size:13.5px;color:var(--muted);margin:0}
+.stt{overflow:hidden}
+.stt .row{display:block;width:100%;padding:14px;background:transparent;border:0;color:inherit;text-align:left;cursor:pointer;font:inherit}
+.stt h3{margin:0 0 7px;font:700 19px/1.15 var(--f-display);letter-spacing:.02em;display:flex;align-items:center;justify-content:space-between;gap:8px}
+.stt[data-open="true"] .chev{transform:rotate(180deg)}
+.kv{display:flex;flex-wrap:wrap;gap:4px 14px;margin-top:9px;font-size:14px;color:var(--muted)}
+.kv b{color:var(--fg);font-weight:600;font-variant-numeric:tabular-nums}
+.sdet{padding:0 14px 14px;display:flex;flex-direction:column;gap:12px}
+.st-h{font:600 11.5px/1 var(--f-body);text-transform:uppercase;letter-spacing:.09em;color:var(--muted);margin:4px 0 0}
+.tbl{width:100%;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums}
+.tbl th{font:600 11.5px/1.2 var(--f-body);color:var(--muted);text-align:right;padding:6px 4px;border-bottom:1px solid var(--line);letter-spacing:.03em}
+.tbl td{padding:7px 4px;border-bottom:1px solid var(--line);text-align:right;vertical-align:top}
+.tbl th:first-child,.tbl td:first-child{text-align:left;padding-left:0}
+.tbl td:last-child,.tbl th:last-child{padding-right:0}
+.tbl tr:last-child td{border-bottom:0}
+.tbl tr.cur td{font-weight:700}
+.tbl .sub{display:block;font-size:12px;color:var(--muted);font-weight:400}
+.tscroll{overflow-x:auto}
+.plink{background:none;border:0;padding:0;font:inherit;color:var(--fg);text-align:left;cursor:pointer;text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px}
+.mrow{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:4px 10px;align-items:baseline;padding:8px 0;border-top:1px solid var(--line);font-size:14px}
+.mrow:first-child{border-top:0}
+.mrow .when{color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap;font-size:13px}
+.mrow .what{min-width:0}
+.mrow .what small{display:block;color:var(--muted);font-size:12.5px}
+.res{font:700 14.5px/1 var(--f-body);font-variant-numeric:tabular-nums;padding:4px 7px;border-radius:6px;white-space:nowrap}
+.res.w{background:var(--blue);color:#fff}
+.res.l{background:var(--surface-2);color:var(--fg)}
+.res.n{color:var(--muted)}
+.ppick{padding:14px;display:flex;flex-direction:column;gap:10px}
+.search{width:100%;font:500 16px/1.2 var(--f-body);color:var(--fg);background:var(--surface);border:1.5px solid var(--line);border-radius:10px;padding:13px 14px}
+.hits{display:flex;flex-direction:column;gap:2px}
+.hit{display:block;width:100%;text-align:left;background:var(--surface-2);border:0;border-radius:8px;padding:10px 12px;color:var(--fg);font:600 15px/1.25 var(--f-body);cursor:pointer}
+.hit small{display:block;font-weight:500;font-size:12.5px;color:var(--muted)}
+.prof{padding:16px;display:flex;flex-direction:column;gap:12px}
+.prof h2{margin:0;font:700 23px/1.15 var(--f-display);letter-spacing:.02em}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.tile{background:var(--surface-2);border-radius:10px;padding:10px 12px}
+.tile small{display:block;font-size:11.5px;color:var(--muted);text-transform:uppercase;letter-spacing:.07em}
+.tile b{display:block;font:700 22px/1.2 var(--f-display);font-variant-numeric:tabular-nums;margin-top:3px}
+.tile span{font-size:12.5px;color:var(--muted)}
+.sbtn{align-self:flex-start;border:1.5px solid var(--line);background:var(--surface);color:var(--fg);font:600 14px/1 var(--f-body);padding:10px 13px;border-radius:9px;cursor:pointer}
+.sbtn.x{border:0;background:transparent;color:var(--muted);padding:6px 0;text-decoration:underline}
+details.allg summary{cursor:pointer;font:600 14px/1.3 var(--f-body);color:var(--cyan);padding:4px 0}
+.big{font:700 44px/1 var(--f-display);font-variant-numeric:tabular-nums;color:var(--cyan)}
+.evsum{padding:16px;display:flex;flex-direction:column;gap:8px}
+.evsum h3{margin:0;font:700 18px/1.2 var(--f-display)}
+.evsum p{margin:0;font-size:14.5px}
+.warn{font-size:13px;color:var(--coral)}
+.bars{display:flex;flex-direction:column;gap:6px}
+.bar{display:grid;grid-template-columns:64px minmax(0,1fr) 34px;gap:8px;align-items:center;font-size:13px;font-variant-numeric:tabular-nums}
+.bar i{display:block;height:14px;border-radius:4px;background:var(--cyan);min-width:2px}
+.bar span:last-child{text-align:right;color:var(--muted)}
+.chiprow{display:flex;flex-wrap:wrap;gap:6px}
+.chiprow .lchip{flex:none}
 </style>
 </head>
 <body>
@@ -203,9 +262,10 @@ body{margin:0}
 
 <main>
   <div class="wrap">
-    <div class="modes" role="group" aria-label="View">
+    <div class="modes three" role="group" aria-label="View">
       <button type="button" class="mode" id="m-club" data-m="club"></button>
       <button type="button" class="mode" id="m-all" data-m="all"></button>
+      <button type="button" class="mode" id="m-stats" data-m="stats"></button>
     </div>
     <div id="clubview" class="view">
     <div class="pick">
@@ -235,6 +295,7 @@ body{margin:0}
       <div class="livebar" id="alivebar" hidden></div>
       <div class="games" id="agames"></div>
     </div>
+    <div id="statsview" class="view" hidden></div>
     <footer><span id="t-src"></span><a id="t-site" href="https://www.tournamentsoftware.com/sport/club.aspx?id=9CA77EC2-61DB-4937-B9AC-024A0704CA09&club=15" target="_blank" rel="noopener"></a></footer>
   </div>
 </main>
@@ -397,7 +458,7 @@ const DAY1="2026-11-28",DAY2="2026-11-29";
 const ADAYS=["2026-11-27","2026-11-28","2026-11-29"];
 const S={lang:store.get("lang")||phoneLang(),team:+store.get("team")||45,day:1,open:new Set(),
   live:null,err:false,res:{},det:{},meta:{},teams:{},fetched:null,version:null,draws:null,courtByMid:{},venueByMid:{},
-  mode:store.get("mode")==="all"?"all":"club",ameals:false,aday:null,league:store.get("league")||"",all:{},aopen:new Set()};
+  mode:["all","stats"].includes(store.get("mode"))?store.get("mode"):"club",ameals:false,aday:null,league:store.get("league")||"",all:{},aopen:new Set()};
 /* After an automatic reload for a new version: put back the open matches, day tab and scroll position. */
 /* Version of this page, stamped in at build time; compared with what the server reports. */
 const BUILD="__BUILD__";
@@ -405,7 +466,7 @@ const RESTORE_KEY="ulsans-restore";
 let restoreY=null;
 try{const x=JSON.parse(sessionStorage.getItem(RESTORE_KEY)||"null");sessionStorage.removeItem(RESTORE_KEY);
   if(x){(x.open||[]).forEach(k=>S.open.add(String(k)));if([1,2,3].includes(x.day))S.day=x.day;restoreY=x.y||0;
-    if(x.mode==="all"||x.mode==="club")S.mode=x.mode;if(ADAYS.includes(x.aday))S.aday=x.aday;(x.aopen||[]).forEach(k=>S.aopen.add(String(k)))}}catch(e){}
+    if(["all","club","stats"].includes(x.mode))S.mode=x.mode;if(ADAYS.includes(x.aday))S.aday=x.aday;(x.aopen||[]).forEach(k=>S.aopen.add(String(k)))}}catch(e){}
 /* A newer version of the page was deployed: reload once, keeping what the viewer had open. */
 function reloadForUpdate(v){
   try{if(sessionStorage.getItem("ulsans-reloaded")===v)return;sessionStorage.setItem("ulsans-reloaded",v);
@@ -685,9 +746,10 @@ function renderAll(L){
 function render(){
   const L=T[S.lang];document.documentElement.lang=S.lang;
   ["et","ru","en"].forEach(l=>$("l-"+l).setAttribute("aria-pressed",l===S.lang));
-  $("m-club").textContent=L.mClub;$("m-all").textContent=L.mAll;
-  $("m-club").setAttribute("aria-pressed",S.mode==="club");$("m-all").setAttribute("aria-pressed",S.mode==="all");
-  $("clubview").hidden=S.mode!=="club";$("allview").hidden=S.mode!=="all";
+  $("m-club").textContent=L.mClub;$("m-all").textContent=L.mAll;$("m-stats").textContent=ST[S.lang].mStats;
+  ["club","all","stats"].forEach(k=>$("m-"+k).setAttribute("aria-pressed",S.mode===k));
+  $("clubview").hidden=S.mode!=="club";$("allview").hidden=S.mode!=="all";$("statsview").hidden=S.mode!=="stats";
+  if(S.mode==="stats"){renderStats(L);return}
   if(S.mode==="all"){$("t-src").textContent=L.src;$("t-site").textContent=L.site;renderAll(L);return}
   $("t-team").textContent=L.team;
   [1,2,3].forEach(n=>{const b=$("d"+n);b.innerHTML=`<span>${n===3?FORK:""}${L.tabs[n-1][0]}</span><small>${L.tabs[n-1][1]}</small>`;b.setAttribute("aria-selected",S.day===n)});
@@ -723,6 +785,222 @@ function render(){
   }).join("")+(S.day===2?aheadHTML(list,L):"");
 }
 
+const SELCHEV='<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>';
+/* ===== Results tab ("Итоги"): statistics of the finished tournament, from stats/klubide-karikas-2026.json ===== */
+const ST={
+ et:{mStats:"Kokkuvõte",secs:["Võistkonnad","Mängija","Mänguliigid"],
+  intro:"Klubide Karikas 2026 lõpptulemused. Andmed: tournamentsoftware.com, salvestatud {d}.",
+  teamsIntro:"Ulsansi {n} võistkonda. Puuduta võistkonda: kohtumised ja kes mida mängis.",
+  matches:"Kohtumised",games:"Mängud",points:"Punktid",share:"Punktide osa",who:"Kes mängis",player:"Mängija",
+  pickUls:"Ulsansi mängija",choose:"— vali mängija —",search:"Või otsi ükskõik millist turniiri mängijat",searchPh:"Kirjuta nimi, nt Tamm",
+  noHits:"Sellist mängijat ei leitud",compare:"Võrdle teise mängijaga",cmpWith:"Võrdle mängijaga",remove:"Eemalda võrdlus",change:"Vali teine mängija",
+  played:"Mänge",wl:"Võidud–kaotused",pts:"Punktid (poolt:vastu)",byEv:"Mänguliigiti",partners:"Paarilised",allGames:"Kõik mängud ({n})",
+  with:"koos",vs:"vastu",together:"Koos mängisid: {n} mängu, {w}–{l}.",against:"Vastamisi: {n} mängu, {a} võitis {w}.",
+  winPct:"Võiduprotsent",
+  evLeague:"Liiga",allLg:"Kõik liigad",ev:{WS:"Naisüksik",MS:"Meesüksik",WD:"Naispaar",MD:"Meespaar",XD:"Segapaar"},
+  evShare:"Mängu tugevam pool saab keskmiselt {p} punktidest",evGames:"{n} mängu · tugevamad {a} : nõrgemad {b} punkti",
+  tight:"Tasavägiseid mänge (tugevamal kuni 55% punktidest): {t} / {n}",fewWarn:"Vähe mänge — number võib juhuslikult kõikuda.",
+  dist:"Kui suure osa punktidest tugevam pool sai",byLg:"See mänguliik liigade kaupa",byEvL:"Kõik mänguliigid selles liigas",closest:"Kõige tasavägisemad mängud",
+  relay:"Formaat on teatevõistlus 100 punktini: mäng lõpeb, kui võistkond jõuab 20, 40, 60… punktini, seega ühe mängu skoor võib olla nii 20:15 kui 34:14. Seepärast võrdleme punktide osa, mitte vahet. Mängu võitja (nagu turniiri lehel) on see, kes jõudis vahepunktini esimesena — mõnikord on tal selles mängus vähem punkte, nt 20:22.",
+  loading:"Laen statistikat…",fail:"Statistikat ei õnnestunud laadida.",wo:"loobumisvõit",grp:"alagrupp",dshort:{"2026-11-27":"R","2026-11-28":"L","2026-11-29":"P"},nGames:"mängu"},
+ ru:{mStats:"Итоги",secs:["Команды","Игрок","Разряды"],
+  intro:"Итоги Klubide Karikas 2026. Данные: tournamentsoftware.com, сохранены {d}.",
+  teamsIntro:"{n} команд Ulsans. Нажми на команду: все матчи и кто в чём играл.",
+  matches:"Матчи",games:"Игры",points:"Очки",share:"Доля очков",who:"Кто играл",player:"Игрок",
+  pickUls:"Игрок Ulsans",choose:"— выбери игрока —",search:"Или найди любого игрока турнира",searchPh:"Начни вводить имя или фамилию",
+  noHits:"Такого игрока не нашлось",compare:"Сравнить с другим игроком",cmpWith:"Сравнить с",remove:"Убрать сравнение",change:"Выбрать другого",
+  played:"Игр",wl:"Победы–поражения",pts:"Очки (за:против)",byEv:"По разрядам",partners:"Партнёры",allGames:"Все игры ({n})",
+  with:"с",vs:"против",together:"Вместе в паре: {n} игр, {w}–{l}.",against:"Друг против друга: {n} игр, {a} выиграл(а) {w}.",
+  winPct:"Процент побед",
+  evLeague:"Лига",allLg:"Все лиги",ev:{WS:"Женская одиночка",MS:"Мужская одиночка",WD:"Женская пара",MD:"Мужская пара",XD:"Микст"},
+  evShare:"Более сильная сторона игры набирает в среднем {p} очков",evGames:"{n} игр · сильнейшие {a} : слабейшие {b} очков",
+  tight:"Упорных игр (у сильнейшей стороны не больше 55% очков): {t} из {n}",fewWarn:"Мало игр — цифра может сильно колебаться.",
+  dist:"Какую долю очков набрала более сильная сторона",byLg:"Этот разряд по лигам",byEvL:"Все разряды в этой лиге",closest:"Самые упорные игры",
+  relay:"Формат — эстафета до 100: игра заканчивается, когда команда набирает 20, 40, 60… очков по общему счёту, поэтому счёт одной игры бывает и 20:15, и 34:14. Поэтому сравниваем долю очков, а не разницу. Победитель игры (как на сайте турнира) — тот, кто первым дошёл до рубежа; иногда у него в этой игре меньше очков, например 20:22.",
+  loading:"Загружаю статистику…",fail:"Не удалось загрузить статистику.",wo:"неявка",grp:"группа",dshort:{"2026-11-27":"Пт","2026-11-28":"Сб","2026-11-29":"Вс"},nGames:"игр"},
+ en:{mStats:"Results",secs:["Teams","Player","Events"],
+  intro:"Klubide Karikas 2026 final results. Data: tournamentsoftware.com, saved {d}.",
+  teamsIntro:"{n} Ulsans teams. Tap a team: all matches and who played what.",
+  matches:"Matches",games:"Games",points:"Points",share:"Point share",who:"Who played",player:"Player",
+  pickUls:"Ulsans player",choose:"— choose a player —",search:"Or find any player of the tournament",searchPh:"Start typing a name",
+  noHits:"No such player found",compare:"Compare with another player",cmpWith:"Compare with",remove:"Remove comparison",change:"Choose another",
+  played:"Games",wl:"Won–lost",pts:"Points (for:against)",byEv:"By event",partners:"Partners",allGames:"All games ({n})",
+  with:"with",vs:"vs",together:"Together as a pair: {n} games, {w}–{l}.",against:"Against each other: {n} games, {a} won {w}.",
+  winPct:"Win rate",
+  evLeague:"League",allLg:"All leagues",ev:{WS:"Women's singles",MS:"Men's singles",WD:"Women's doubles",MD:"Men's doubles",XD:"Mixed doubles"},
+  evShare:"The stronger side of a game takes {p} of the points on average",evGames:"{n} games · stronger {a} : weaker {b} points",
+  tight:"Close games (stronger side at most 55% of points): {t} of {n}",fewWarn:"Few games — this number can swing a lot.",
+  dist:"Share of points the stronger side took",byLg:"This event by league",byEvL:"All events in this league",closest:"Closest games",
+  relay:"The format is a relay to 100: a game ends when a team reaches 20, 40, 60… on the running score, so one game can end 20:15 or 34:14. That is why we compare point share, not margin. The winner of a game (as on the tournament site) is whoever reached the target first — sometimes with fewer points in that game, e.g. 20:22.",
+  loading:"Loading statistics…",fail:"Could not load the statistics.",wo:"walkover",grp:"group",dshort:{"2026-11-27":"Fri","2026-11-28":"Sat","2026-11-29":"Sun"},nGames:"games"}};
+const fmt=(s,o)=>s.replace(/\{(\w+)\}/g,(_,k)=>o[k]);
+const pct=x=>isFinite(x)?Math.round(x*100)+"%":"–";
+const LG_KEY=[null,"E","2","3","R"];
+const lgName=(i,L)=>i===0?"Meistriliiga":(L.lg[LG_KEY[i]]||"");
+const norm=s=>s.normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase();
+S.st={sec:store.get("st-sec")||"team",open:new Set(),a:+store.get("st-a")||0,b:0,cmp:false,q:"",qb:"",lg:-1,ev:0};
+S.stats=null;S.statsErr=false;
+
+/* Index the file once: lookups by id, and every game with its match and league. */
+function statsIndex(d){
+  const X={d,teams:{},players:{},matches:{},games:[],byPlayer:{}};
+  d.teams.forEach(([id,name,lg,grp])=>X.teams[id]={id,name,lg,grp,uls:/^Ulsans\b/.test(name)});
+  d.players.forEach(([id,name,team])=>X.players[id]={id,name,team,key:norm(name)});
+  d.matches.forEach(([mid,date,time,stage,h,a,hs,as,note])=>X.matches[mid]={mid,date,time,stage,h,a,hs,as,note});
+  d.games.forEach(([mid,ev,hid,aid,hp,ap,w])=>{
+    const m=X.matches[mid],g={m,ev:d.events[ev],hid,aid,hp,ap,w,lg:X.teams[m.h].lg};
+    /* stronger side = more points in this game (the site's winner is whoever reached the running target first) */
+    g.win=Math.max(hp,ap);g.lose=Math.min(hp,ap);g.sh=g.win/(g.win+g.lose);
+    X.games.push(g);
+    [...hid,...aid].forEach(p=>(X.byPlayer[p]=X.byPlayer[p]||[]).push(g));
+  });
+  X.uls=Object.values(X.teams).filter(t=>t.uls).sort((a,b)=>a.lg-b.lg||a.name.localeCompare(b.name));
+  return X;
+}
+async function loadStats(){
+  if(S.stats||S.statsLoading)return;S.statsLoading=true;
+  try{const r=await fetch("/stats/klubide-karikas-2026.json");if(!r.ok)throw 0;S.stats=statsIndex(await r.json());S.statsErr=false}
+  catch(e){S.statsErr=true}
+  S.statsLoading=false;render();
+}
+/* One player's view of a game: own side, partner, opponents, points for/against, won. */
+function pview(g,pid){
+  const home=g.hid.includes(pid),mine=home?g.hid:g.aid,opp=home?g.aid:g.hid;
+  return {g,home,partner:mine.find(x=>x!==pid)||null,opp,pf:home?g.hp:g.ap,pa:home?g.ap:g.hp,won:g.w===(home?1:2),
+    team:home?g.m.h:g.m.a,oteam:home?g.m.a:g.m.h};
+}
+function psum(pid){
+  const X=S.stats,list=(X.byPlayer[pid]||[]).map(g=>pview(g,pid)).sort((a,b)=>(a.g.m.date+a.g.m.time).localeCompare(b.g.m.date+b.g.m.time)||X.d.events.indexOf(a.g.ev)-X.d.events.indexOf(b.g.ev));
+  const s={list,n:list.length,w:0,pf:0,pa:0,ev:{},partners:{}};
+  list.forEach(v=>{s.w+=v.won;s.pf+=v.pf;s.pa+=v.pa;
+    const e=s.ev[v.g.ev]=s.ev[v.g.ev]||{n:0,w:0,pf:0,pa:0};e.n++;e.w+=v.won;e.pf+=v.pf;e.pa+=v.pa;
+    if(v.partner){const k=v.partner+"|"+v.g.ev,p=s.partners[k]=s.partners[k]||{id:v.partner,ev:v.g.ev,n:0,w:0};p.n++;p.w+=v.won}});
+  return s;
+}
+const pname=id=>{const p=S.stats.players[id];return p?p.name:"?"};
+const tname=id=>{const t=S.stats.teams[id];return t?t.name:"?"};
+const tlabel=(t,L)=>`${esc(t.name)} · ${lgName(t.lg,L)}`;
+const plink=id=>`<button type="button" class="plink" data-pl="${id}">${esc(pname(id))}</button>`;
+function stageLabel(m,L,SL){if(!m.stage)return"";const g=m.stage.match(/^Group (\w+)$/);return g?`${SL.grp} ${g[1]}`:bracketName(m.stage,L)}
+function resPill(a,b,won){return a==null?`<span class="res n">–</span>`:`<span class="res ${won?"w":"l"}">${a}:${b}</span>`}
+
+function statsTeams(L,SL){
+  const X=S.stats;
+  return `<p class="sintro">${fmt(SL.teamsIntro,{n:X.uls.length})}</p>`+X.uls.map(t=>{
+    const ms=Object.values(X.matches).filter(m=>m.h===t.id||m.a===t.id).sort((a,b)=>(a.date+a.time).localeCompare(b.date+b.time));
+    let mw=0,ml=0,gw=0,gl=0,pf=0,pa=0;const who={};
+    ms.forEach(m=>{const home=m.h===t.id;if(m.hs!=null){const [a,b]=home?[m.hs,m.as]:[m.as,m.hs];a>b?mw++:ml++}});
+    X.games.filter(g=>g.m.h===t.id||g.m.a===t.id).forEach(g=>{const home=g.m.h===t.id,won=g.w===(home?1:2);won?gw++:gl++;pf+=home?g.hp:g.ap;pa+=home?g.ap:g.hp;
+      (home?g.hid:g.aid).forEach(p=>{const o=who[p]=who[p]||{n:0,w:0,ev:{}};o.n++;o.w+=won;o.ev[g.ev]=(o.ev[g.ev]||0)+1})});
+    const open=S.st.open.has(t.id);
+    const grp=t.grp?` · ${SL.grp} ${t.grp}`:"";
+    const det=!open?"":`<div class="sdet"><p class="st-h">${SL.matches}</p><div>${ms.map(m=>{const home=m.h===t.id,o=home?m.a:m.h,[a,b]=home?[m.hs,m.as]:[m.as,m.hs];
+        return `<div class="mrow"><span class="when">${SL.dshort[m.date]} ${m.time}</span><span class="what">${esc(tname(o))}<small>${esc(stageLabel(m,L,SL))}${m.note?" · "+SL.wo:""}</small></span>${resPill(a,b,a>b)}</div>`}).join("")}</div>
+      <p class="st-h">${SL.who}</p><div class="tscroll"><table class="tbl"><thead><tr><th>${SL.player}</th><th>${SL.played}</th><th>${SL.wl}</th></tr></thead><tbody>${
+        Object.entries(who).sort((a,b)=>b[1].n-a[1].n||pname(a[0]).localeCompare(pname(b[0]))).map(([p,o])=>`<tr><td>${plink(p)}<span class="sub">${X.d.events.filter(e=>o.ev[e]).map(e=>`${L.ev[e]} ${o.ev[e]}`).join(" · ")}</span></td><td>${o.n}</td><td>${o.w}–${o.n-o.w}</td></tr>`).join("")}</tbody></table></div></div>`;
+    return `<div class="card stt" data-open="${open}"><button type="button" class="row" data-tm="${t.id}" aria-expanded="${open}"><h3><span>${esc(t.name)}</span>${CHEV}</h3><div class="meta"><span class="chip league">${lgName(t.lg,L)}</span>${t.grp?`<span class="chip">${SL.grp} ${t.grp}</span>`:""}</div>
+      <div class="kv"><span>${SL.matches} <b>${mw}–${ml}</b></span><span>${SL.games} <b>${gw}–${gl}</b></span><span>${SL.points} <b>${pf}:${pa}</b> (${pct(pf/(pf+pa))})</span></div></button>${det}</div>`;
+  }).join("");
+}
+
+function pickerHTML(slot,L,SL){
+  const X=S.stats,cur=slot==="a"?S.st.a:S.st.b,q=slot==="a"?S.st.q:S.st.qb;
+  const opts=X.uls.map(t=>`<optgroup label="${tlabel(t,L)}">${Object.values(X.players).filter(p=>p.team===t.id).sort((a,b)=>a.name.localeCompare(b.name)).map(p=>`<option value="${p.id}"${p.id===cur?" selected":""}>${esc(p.name)}</option>`).join("")}</optgroup>`).join("");
+  let hits="";
+  if(q.trim().length>=2){
+    const words=norm(q).split(/\s+/).filter(Boolean);
+    const found=Object.values(X.players).filter(p=>words.every(w=>p.key.includes(w))).slice(0,8);
+    hits=found.length?found.map(p=>{const t=X.teams[p.team];return `<button type="button" class="hit" data-pick="${slot}" data-id="${p.id}">${esc(p.name)}<small>${t?tlabel(t,L):""}</small></button>`}).join(""):`<p class="sintro">${SL.noHits}</p>`;
+  }
+  return `<div class="card ppick"><label class="lbl" for="pk-${slot}">${slot==="a"?SL.pickUls:SL.cmpWith}</label><div class="selwrap"><select id="pk-${slot}" data-sel="${slot}"><option value="">${SL.choose}</option>${opts}</select>${SELCHEV}</div>
+    <label class="lbl" for="q-${slot}">${SL.search}</label><input class="search" id="q-${slot}" data-q="${slot}" type="search" autocomplete="off" placeholder="${SL.searchPh}" value="${esc(q)}"><div class="hits">${hits}</div></div>`;
+}
+function profileHTML(pid,L,SL){
+  const X=S.stats,p=X.players[pid],t=X.teams[p.team],s=psum(pid);
+  const evRows=X.d.events.filter(e=>s.ev[e]).map(e=>{const o=s.ev[e];return `<tr><td>${SL.ev[e]}</td><td>${o.n}</td><td>${o.w}–${o.n-o.w}</td><td>${o.pf}:${o.pa}</td><td>${pct(o.pf/(o.pf+o.pa))}</td></tr>`}).join("");
+  const parts=Object.values(s.partners).sort((a,b)=>b.n-a.n);
+  const games=s.list.map(v=>`<div class="mrow"><span class="when">${SL.dshort[v.g.m.date]} ${v.g.m.time}</span><span class="what">${L.ev[v.g.ev]}${v.partner?` · ${SL.with} ${esc(pname(v.partner))}`:""}<small>${SL.vs} ${v.opp.map(x=>esc(pname(x))).join(" / ")} (${esc(tname(v.oteam))})</small></span>${resPill(v.pf,v.pa,v.won)}</div>`).join("");
+  return `<section class="card prof"><h2>${esc(p.name)}</h2><div class="meta"><span class="chip league">${t?lgName(t.lg,L):""}</span><span class="chip">${t?esc(t.name):""}</span>${t&&t.grp?`<span class="chip">${SL.grp} ${t.grp}</span>`:""}</div>
+    <div class="tiles"><div class="tile"><small>${SL.played}</small><b>${s.n}</b></div><div class="tile"><small>${SL.wl}</small><b>${s.w}–${s.n-s.w}</b></div>
+    <div class="tile"><small>${SL.pts}</small><b>${s.pf}:${s.pa}</b></div><div class="tile"><small>${SL.share}</small><b>${pct(s.pf/(s.pf+s.pa))}</b></div></div>
+    <p class="st-h">${SL.byEv}</p><div class="tscroll"><table class="tbl"><thead><tr><th></th><th>${SL.played}</th><th>${SL.wl}</th><th>${SL.points}</th><th>%</th></tr></thead><tbody>${evRows}</tbody></table></div>
+    ${parts.length?`<p class="st-h">${SL.partners}</p><div class="tscroll"><table class="tbl"><thead><tr><th></th><th>${SL.played}</th><th>${SL.wl}</th></tr></thead><tbody>${parts.map(o=>`<tr><td>${plink(o.id)}<span class="sub">${SL.ev[o.ev]}</span></td><td>${o.n}</td><td>${o.w}–${o.n-o.w}</td></tr>`).join("")}</tbody></table></div>`:""}
+    <details class="allg"><summary>${fmt(SL.allGames,{n:s.n})}</summary><div>${games}</div></details></section>`;
+}
+function compareHTML(a,b,L,SL){
+  const X=S.stats,A=psum(a),B=psum(b);
+  const row=(label,fa,fb)=>`<tr><td>${label}</td><td>${fa}</td><td>${fb}</td></tr>`;
+  const evs=X.d.events.filter(e=>A.ev[e]||B.ev[e]);
+  const evCell=(s,e)=>s.ev[e]?`${s.ev[e].w}–${s.ev[e].n-s.ev[e].w} · ${pct(s.ev[e].pf/(s.ev[e].pf+s.ev[e].pa))}`:"–";
+  const both=A.list.filter(v=>v.partner===b),vs=A.list.filter(v=>v.opp.includes(b));
+  const notes=[both.length?fmt(SL.together,{n:both.length,w:both.filter(v=>v.won).length,l:both.filter(v=>!v.won).length}):"",
+    vs.length?fmt(SL.against,{n:vs.length,a:esc(pname(a)),w:vs.filter(v=>v.won).length}):""].filter(Boolean);
+  return `<section class="card prof"><div class="tscroll"><table class="tbl"><thead><tr><th></th><th>${esc(pname(a))}</th><th>${esc(pname(b))}</th></tr></thead><tbody>
+    ${row(SL.played,A.n,B.n)}${row(SL.wl,`${A.w}–${A.n-A.w}`,`${B.w}–${B.n-B.w}`)}${row(SL.winPct,pct(A.w/A.n),pct(B.w/B.n))}
+    ${row(SL.pts,`${A.pf}:${A.pa}`,`${B.pf}:${B.pa}`)}${row(SL.share,pct(A.pf/(A.pf+A.pa)),pct(B.pf/(B.pf+B.pa)))}
+    ${evs.map(e=>row(SL.ev[e],evCell(A,e),evCell(B,e))).join("")}</tbody></table></div>${notes.map(n=>`<p class="sintro">${n}</p>`).join("")}</section>`;
+}
+function statsPlayer(L,SL){
+  const st=S.st;let h=pickerHTML("a",L,SL);
+  if(!st.a||!S.stats.players[st.a])return h;
+  if(!st.cmp)return h+profileHTML(st.a,L,SL)+`<button type="button" class="sbtn" data-act="cmp">${SL.compare}</button>`;
+  /* comparing: the side-by-side table comes first, the full profile of the first player below it */
+  if(st.b&&S.stats.players[st.b]&&st.b!==st.a)h+=compareHTML(st.a,st.b,L,SL)+`<button type="button" class="sbtn x" data-act="newb">${SL.change}</button>`;
+  else h+=pickerHTML("b",L,SL);
+  return h+`<button type="button" class="sbtn x" data-act="nocmp">${SL.remove}</button>`+profileHTML(st.a,L,SL);
+}
+
+function evAgg(gs){const n=gs.length,a=gs.reduce((s,g)=>s+g.win,0),b=gs.reduce((s,g)=>s+g.lose,0);return {n,a,b,sh:a/(a+b),tight:gs.filter(g=>g.sh<=0.55).length}}
+function statsEvents(L,SL){
+  const X=S.stats,st=S.st,E=X.d.events[st.ev];
+  const inLg=g=>st.lg<0||g.lg===st.lg;
+  const gs=X.games.filter(g=>g.ev===E&&inLg(g)),A=evAgg(gs);
+  const lgChips=`<div class="chiprow">${[-1,0,1,2,3,4].map(i=>`<button type="button" class="lchip" data-slg="${i}" aria-pressed="${st.lg===i}">${i<0?SL.allLg:lgName(i,L)}</button>`).join("")}</div>`;
+  const evChips=`<div class="chiprow">${X.d.events.map((e,i)=>`<button type="button" class="lchip" data-sev="${i}" aria-pressed="${st.ev===i}">${SL.ev[e]}</button>`).join("")}</div>`;
+  const B=[[.5,.55],[.55,.6],[.6,.65],[.65,.7],[.7,.8],[.8,1.01]],cnt=B.map(([lo,hi])=>gs.filter(g=>g.sh>=lo&&g.sh<hi).length),mx=Math.max(1,...cnt);
+  const bars=B.map(([lo,hi],i)=>`<div class="bar"><span>${Math.round(lo*100)}–${Math.min(100,Math.round(hi*100))}%</span><i style="width:${100*cnt[i]/mx}%"></i><span>${cnt[i]}</span></div>`).join("");
+  const byLg=[0,1,2,3,4].map(i=>{const x=evAgg(X.games.filter(g=>g.ev===E&&g.lg===i));return `<tr class="${st.lg===i?"cur":""}"><td>${lgName(i,L)}</td><td>${x.n}</td><td>${x.a}:${x.b}</td><td>${pct(x.sh)}</td></tr>`}).join("");
+  const byEv=X.d.events.map((e,i)=>{const x=evAgg(X.games.filter(g=>g.ev===e&&inLg(g)));return `<tr class="${st.ev===i?"cur":""}"><td>${SL.ev[e]}</td><td>${x.n}</td><td>${x.a}:${x.b}</td><td>${pct(x.sh)}</td></tr>`}).join("");
+  const close=gs.slice().sort((a,b)=>a.sh-b.sh||(b.win+b.lose)-(a.win+a.lose)).slice(0,5).map(g=>{
+    const top=g.hp>=g.ap,W=top?g.hid:g.aid,Lo=top?g.aid:g.hid,wt=top?g.m.h:g.m.a,lt=top?g.m.a:g.m.h;
+    return `<div class="mrow"><span class="when">${SL.dshort[g.m.date]} ${g.m.time}</span><span class="what">${W.map(plink).join(" / ")} – ${Lo.map(plink).join(" / ")}<small>${esc(tname(wt))} – ${esc(tname(lt))} · ${lgName(g.lg,L)}</small></span><span class="res l">${g.win}:${g.lose}</span></div>`}).join("");
+  const head=`${SL.ev[E]} · ${st.lg<0?SL.allLg:lgName(st.lg,L)}`;
+  return lgChips+evChips+(A.n?`<section class="card evsum"><h3>${head}</h3><div class="big">${pct(A.sh)}</div><p>${fmt(SL.evShare,{p:pct(A.sh)})}</p>
+    <p class="sintro">${fmt(SL.evGames,{n:A.n,a:A.a,b:A.b})}</p><p class="sintro">${fmt(SL.tight,{t:A.tight,n:A.n})}</p>${A.n<20?`<p class="warn">${SL.fewWarn}</p>`:""}
+    <p class="st-h">${SL.dist}</p><div class="bars">${bars}</div></section>`:`<div class="card empty">–</div>`)+
+    `<section class="card evsum"><p class="st-h">${SL.byLg}: ${SL.ev[E]}</p><div class="tscroll"><table class="tbl"><thead><tr><th>${SL.evLeague}</th><th>${SL.nGames}</th><th>${SL.points}</th><th>%</th></tr></thead><tbody>${byLg}</tbody></table></div></section>
+    <section class="card evsum"><p class="st-h">${SL.byEvL}: ${st.lg<0?SL.allLg:lgName(st.lg,L)}</p><div class="tscroll"><table class="tbl"><thead><tr><th></th><th>${SL.nGames}</th><th>${SL.points}</th><th>%</th></tr></thead><tbody>${byEv}</tbody></table></div></section>
+    ${close?`<section class="card evsum"><p class="st-h">${SL.closest}</p><div>${close}</div></section>`:""}<p class="sintro">${SL.relay}</p>`;
+}
+function renderStats(L){
+  const SL=ST[S.lang],v=$("statsview");
+  $("t-src").textContent=L.src.split(" · ")[0];$("t-site").textContent=L.site;
+  if(!S.stats){v.innerHTML=`<div class="card empty">${S.statsErr?SL.fail:SL.loading}</div>`;loadStats();return}
+  const keep=document.activeElement&&document.activeElement.dataset?document.activeElement.dataset.q:null,caret=keep?document.activeElement.selectionStart:0;
+  const secs=["team","player","ev"];
+  v.innerHTML=`<p class="sintro">${fmt(SL.intro,{d:S.stats.d.exported.split("-").reverse().join(".")})}</p>
+    <div class="tabs stabs" role="tablist">${secs.map((k,i)=>`<button type="button" role="tab" data-sec="${k}" aria-selected="${S.st.sec===k}">${SL.secs[i]}</button>`).join("")}</div>`+
+    (S.st.sec==="player"?statsPlayer(L,SL):S.st.sec==="ev"?statsEvents(L,SL):statsTeams(L,SL));
+  if(keep){const el=document.querySelector(`[data-q="${keep}"]`);if(el){el.focus();el.setSelectionRange(caret,caret)}}
+}
+function openPlayer(id){S.st.sec="player";S.st.a=+id;S.st.q="";S.st.cmp=false;S.st.b=0;store.set("st-a",id);store.set("st-sec","player");render();window.scrollTo(0,0)}
+$("statsview").addEventListener("click",e=>{
+  const t=e.target.closest("[data-sec],[data-tm],[data-pl],[data-pick],[data-act],[data-slg],[data-sev]");if(!t)return;const st=S.st;
+  if(t.dataset.sec){st.sec=t.dataset.sec;store.set("st-sec",st.sec)}
+  else if(t.dataset.tm){const k=+t.dataset.tm;st.open.has(k)?st.open.delete(k):st.open.add(k)}
+  else if(t.dataset.pl){openPlayer(t.dataset.pl);return}
+  else if(t.dataset.pick){const id=+t.dataset.id;if(t.dataset.pick==="a"){openPlayer(id);return}st.b=id;st.qb=""}
+  else if(t.dataset.act==="cmp")st.cmp=true;
+  else if(t.dataset.act==="nocmp"){st.cmp=false;st.b=0}
+  else if(t.dataset.act==="newb"){st.b=0}
+  else if(t.dataset.slg)st.lg=+t.dataset.slg;
+  else if(t.dataset.sev)st.ev=+t.dataset.sev;
+  render();
+});
+$("statsview").addEventListener("change",e=>{const s=e.target.dataset.sel;if(!s||!e.target.value)return;
+  if(s==="a")openPlayer(e.target.value);else{S.st.b=+e.target.value;render()}});
+$("statsview").addEventListener("input",e=>{const s=e.target.dataset.q;if(!s)return;if(s==="a")S.st.q=e.target.value;else S.st.qb=e.target.value;render()});
+
 function isDark(){const a=document.documentElement.getAttribute("data-theme");if(a)return a==="dark";return matchMedia("(prefers-color-scheme: dark)").matches}
 const SUN='<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>';
 const MOON='<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>';
@@ -753,7 +1031,7 @@ $("games").addEventListener("click",e=>{
   render();
 });
 matchMedia("(prefers-color-scheme: dark)").addEventListener("change",paintThemeBtn);
-setInterval(()=>{render();refresh()},60000);
+setInterval(()=>{if(S.mode!=="stats")render();refresh()},60000);
 document.addEventListener("visibilitychange",refresh);
 
 render();paintThemeBtn();loadResults().then(()=>{loadDraws();if(S.mode==="all")loadAll(S.aday)});
