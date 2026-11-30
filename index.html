@@ -377,8 +377,8 @@ const T={
   group:"group",lg:{E:"Esiliiga","2":"League 2","3":"League 3",R:"Rahvaliiga"},src:"Data: tournamentsoftware.com · as of 24.11.2026",site:"Open tournament page",light:"Light theme",dark:"Dark theme",players:"players"}};
 
 const TX={
- et:{hint:"Puuduta mängu: koosseis ja tulemused",live:"Tulemused uuenevad automaatselt",upd:"uuendatud",err:"Turniiri lehega pole ühendust, proovin uuesti",lineup:"Vastase koosseis",ts:"Ava tournamentsoftware'is",loading:"Laen tulemusi…",noRes:"Tulemusi veel pole",ev:{WS:"NÜ",MS:"MÜ",WD:"NP",MD:"MP",XD:"SP"}},
- ru:{hint:"Нажми на игру: состав и результаты",live:"Результаты обновляются автоматически",upd:"обновлено",err:"Нет связи с сайтом турнира, пробую снова",lineup:"Состав соперника",ts:"Открыть на tournamentsoftware",loading:"Загружаю результаты…",noRes:"Результатов пока нет",ev:{WS:"ЖО",MS:"МО",WD:"ЖП",MD:"МП",XD:"Микст"}},
+ et:{hint:"Puuduta mängu: koosseis ja tulemused",live:"Tulemused uuenevad automaatselt",upd:"uuendatud",err:"Turniiri lehega pole ühendust, proovin uuesti",lineup:"Vastase koosseis",ts:"Ava tournamentsoftware'is",loading:"Laen tulemusi…",noRes:"Tulemusi veel pole",ev:{WS:"WS",MS:"MS",WD:"WD",MD:"MD",XD:"XD"}},
+ ru:{hint:"Нажми на игру: состав и результаты",live:"Результаты обновляются автоматически",upd:"обновлено",err:"Нет связи с сайтом турнира, пробую снова",lineup:"Состав соперника",ts:"Открыть на tournamentsoftware",loading:"Загружаю результаты…",noRes:"Результатов пока нет",ev:{WS:"WS",MS:"MS",WD:"WD",MD:"MD",XD:"XD"}},
  en:{hint:"Tap a match: lineup and results",live:"Results update automatically",upd:"updated",err:"Can't reach the tournament site, retrying",lineup:"Opponent lineup",ts:"Open on tournamentsoftware",loading:"Loading results…",noRes:"No results yet",ev:{WS:"WS",MS:"MS",WD:"WD",MD:"MD",XD:"XD"}}};
 Object.keys(TX).forEach(l=>Object.assign(T[l],TX[l]));
 const ORD=n=>n+(n===1?"st":n===2?"nd":n===3?"rd":"th");
