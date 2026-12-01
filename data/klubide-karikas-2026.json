@@ -1,17 +1,19 @@
 {
  "tournament": "9CA77EC2-61DB-4937-B9AC-024A0704CA09",
- "exported": "2026-11-30T13:42:31.907Z",
+ "exported": "2026-12-01T14:26:02.763Z",
  "teams": [
   {
    "id": 1,
    "name": "Triiton I",
    "men": [
-    "Koov, Joosep",
-    "Leppik, Oliver"
+    "Jakobson, Margo",
+    "Neufeld, Karl Kristjan",
+    "Tiitsaar, Ago"
    ],
    "women": [
-    "Rattasepp, Hanna",
-    "Tamberg, Liis"
+    "Riig, Kadi",
+    "Spilevoi, Kristine",
+    "Teller, Kaidi"
    ],
    "other": []
   },
@@ -19,12 +21,13 @@
    "id": 2,
    "name": "Triiton II",
    "men": [
-    "Koov, Joosep",
-    "Leppik, Oliver"
+    "Jakobson, Margo",
+    "Neufeld, Karl Kristjan",
+    "Tiitsaar, Ago"
    ],
    "women": [
-    "Rattasepp, Hanna",
-    "Tamberg, Liis"
+    "Kang, Uni",
+    "Toodu, Laura"
    ],
    "other": []
   },
@@ -32,12 +35,12 @@
    "id": 3,
    "name": "Triiton III",
    "men": [
-    "Koov, Joosep",
-    "Leppik, Oliver"
+    "Papson, Aleks-Andre",
+    "Spassky, Dmitry"
    ],
    "women": [
-    "Rattasepp, Hanna",
-    "Tamberg, Liis"
+    "Kang, Uni",
+    "Toodu, Laura"
    ],
    "other": []
   },
@@ -45,12 +48,13 @@
    "id": 4,
    "name": "USTA",
    "men": [
-    "Koov, Joosep",
-    "Leppik, Oliver"
+    "Ignašev, Andrei",
+    "Nurme, Janek"
    ],
    "women": [
-    "Rattasepp, Hanna",
-    "Tamberg, Liis"
+    "Riig, Kadi",
+    "Spilevoi, Kristine",
+    "Teller, Kaidi"
    ],
    "other": []
   },
@@ -58,13 +62,13 @@
    "id": 5,
    "name": "USTA",
    "men": [
-    "Aru, Andres",
-    "Kivinurm, Karl",
-    "Lukin, Vahur"
+    "Sassian, Priit",
+    "Wu, Gaoheng"
    ],
    "women": [
-    "Habakukk, Marge",
-    "Remmelkoor, Kati"
+    "Krüüner, Anni",
+    "Tsirk, Rica",
+    "Uluhanjants, Anna Aleksandra"
    ],
    "other": []
   },
@@ -72,13 +76,14 @@
    "id": 6,
    "name": "Triiton I",
    "men": [
-    "Aru, Andres",
-    "Kivinurm, Karl",
-    "Lukin, Vahur"
+    "Oona, Märt",
+    "Puija, Henrik",
+    "Redfearn, Matt"
    ],
    "women": [
-    "Saadoja, Gretel",
-    "Saluste, Kai-Riin"
+    "Krüüner, Anni",
+    "Tsirk, Rica",
+    "Uluhanjants, Anna Aleksandra"
    ],
    "other": []
   },
@@ -113,14 +118,14 @@
    "id": 9,
    "name": "USTA",
    "men": [
-    "Kasekamp, Erko",
-    "Müürsepp, Art Richard",
-    "Saarepuu, Markus"
+    "Lepik, Erik",
+    "Lepik, Priit",
+    "Pappel, Otto Kaur"
    ],
    "women": [
-    "Inselberg, Karoliine",
-    "Kaljumäe, Kadi",
-    "Kask, Mia"
+    "Kostjakova, Natalja",
+    "Urberg, Tairi",
+    "Väester, Leila"
    ],
    "other": []
   },
@@ -178,8 +183,9 @@
     "Linnamägi, Raul"
    ],
    "women": [
-    "Mändoja, Maris",
-    "Schmidt, Dagmar"
+    "Bender, Hanna",
+    "Rand, Karin",
+    "Uudeküll-Romot, Esta"
    ],
    "other": []
   },
@@ -233,9 +239,8 @@
     "Tämm, Eduard"
    ],
    "women": [
-    "Kadai, Loore-Lisete",
-    "Luts, Grettel",
-    "Somova, Maria"
+    "Treffner, Kadri",
+    "Vares, Triinu"
    ],
    "other": []
   },
@@ -286,14 +291,12 @@
    "id": 22,
    "name": "TalTech",
    "men": [
-    "Aros, Karmo",
-    "Eerma, Martti",
-    "Vahtra, Veiko"
+    "Eller, Neeme-Andreas",
+    "Singh, Shakti"
    ],
    "women": [
-    "Kotke, Tiina",
-    "Leuska, Lisbeth",
-    "Žauvoronok, Gätliin"
+    "Sakarias, Mia",
+    "Tamme, Mia Lisette"
    ],
    "other": []
   },
@@ -342,12 +345,13 @@
    "id": 26,
    "name": "Fookus I",
    "men": [
-    "Lamp, Enn",
-    "Orman, Kristo"
+    "Tõkke, Martin",
+    "Trei, Indrek"
    ],
    "women": [
-    "Lell, Tiina",
-    "Maruse, Margit"
+    "Kruus, Ave",
+    "Tammeleht, Gerli",
+    "Valss, Rale"
    ],
    "other": []
   },
@@ -395,14 +399,13 @@
    "id": 30,
    "name": "Fookus",
    "men": [
-    "Järveoja, Mikk",
-    "Kaljurand, Kristjan",
-    "Sorge, Heiki"
+    "Kolessov, Jevgeni",
+    "Lillend, Erik",
+    "Veermets, Taavo"
    ],
    "women": [
-    "Margus, Kertu",
-    "Merisalu, Heili",
-    "Pintšuk, Karolina"
+    "Leemets, Maribel-Marii",
+    "Serbin, Merily"
    ],
    "other": []
   },
@@ -454,12 +457,13 @@
    "id": 34,
    "name": "Tallinna Sulgpallikeskus II",
    "men": [
-    "Kert, Karl",
-    "Õunmaa, Mikk"
+    "Asperk, Ilmari",
+    "Braschinsky, Roland",
+    "Tarbe, Samuel"
    ],
    "women": [
-    "Saarnivaara, Petra",
-    "Üprus, Ramona"
+    "Ehastu, Marje",
+    "Rajamägi, Siiri"
    ],
    "other": []
   },
@@ -480,13 +484,14 @@
    "id": 36,
    "name": "Veeriku I",
    "men": [
-    "Bajars, Regnars",
-    "Jõudu, Tauri"
+    "Kaljumäe, Rainer",
+    "Smidt, Teet",
+    "Üprus, Sten"
    ],
    "women": [
-    "Nadtochyi, Anzhelika",
-    "Ojamaa, Kelly",
-    "Pallon, Marta Helena"
+    "Helm, Ulla",
+    "Küüsvek, Marianne",
+    "Vana, Laura"
    ],
    "other": []
   },
@@ -522,13 +527,12 @@
    "id": 39,
    "name": "Veeriku I",
    "men": [
-    "Kulbins, Daniels",
-    "Tiideberg, Alar",
-    "Virkmaa, Timmo"
+    "Randmaa, Reimo",
+    "Vaard, Reio"
    ],
    "women": [
-    "Massur, Rosann",
-    "Themas, Elsa"
+    "Välk, Triin",
+    "Vanaveski, Diana"
    ],
    "other": []
   },
@@ -536,13 +540,14 @@
    "id": 40,
    "name": "Veeriku II",
    "men": [
-    "Aia, Sander",
-    "Tampuu, Timo",
-    "Zagura, Maksim"
+    "Kihu, Janar",
+    "Pallon, Indrek",
+    "Tina, Jürgen"
    ],
    "women": [
-    "Jõemets, Annaliisa",
-    "Reimand, Janeli"
+    "Piir, Mari-Ann",
+    "Ratt, Brianna",
+    "Tamberg, Meelika"
    ],
    "other": []
   },
@@ -564,12 +569,12 @@
    "id": 42,
    "name": "Veeriku",
    "men": [
-    "Lutsar, Allar",
-    "Padar, Reigo"
+    "Õkva, Raul",
+    "Taal, Andreas"
    ],
    "women": [
-    "Kalk, Mariana",
-    "Külm, Helin"
+    "Leiger, Külli",
+    "Sulbi, Taisi"
    ],
    "other": []
   },
@@ -590,12 +595,13 @@
    "id": 44,
    "name": "Fööniks",
    "men": [
-    "Pankin, Roman",
-    "Šleimovitš, Viktor"
+    "Mandel, Erhard",
+    "Martin, Margo",
+    "Traat, Mati"
    ],
    "women": [
-    "Bogdanova, Tatjana",
-    "Medvedeva, Maria"
+    "Martin, Elina",
+    "Veider, Marje"
    ],
    "other": []
   },
@@ -616,12 +622,13 @@
    "id": 46,
    "name": "Ulsans I",
    "men": [
-    "Samoylenko, Aleksander",
-    "Sergeev, Ivan"
+    "Agarwal, Anupam Krishna",
+    "Hurt, Maanus"
    ],
    "women": [
-    "Kalinina, Maria",
-    "Kundla, Helen"
+    "Arhipova, Jekaterina",
+    "Lorents, Viktorija",
+    "Sepp, Katre"
    ],
    "other": []
   },
@@ -684,13 +691,12 @@
    "id": 51,
    "name": "Ulsans III",
    "men": [
-    "Ivanov, Aleksei",
-    "Kaleis, Stanislav",
-    "Kirejev, Mihhail"
+    "Davydenko, Andrei",
+    "Semjonov, Dmitri"
    ],
    "women": [
-    "Gorškova, Polina",
-    "Koroleva, Anastassia"
+    "Evtykh, Svetlana",
+    "Kurbachova, Yuliya"
    ],
    "other": []
   },
@@ -698,12 +704,13 @@
    "id": 52,
    "name": "Ulsans IV",
    "men": [
-    "Mekhed, Igor",
-    "Mõttus, Martin"
+    "Ivlev, Ilja",
+    "Nigul, Ivar",
+    "Podlesnov, Aleksei"
    ],
    "women": [
-    "Maier, Xenia",
-    "Mekhed, Maria"
+    "Mõttus, Jelena",
+    "Nikkinen, Svetlana"
    ],
    "other": []
   },
@@ -724,12 +731,13 @@
    "id": 54,
    "name": "Ulsans II",
    "men": [
-    "Kaasik, Taavi",
-    "Suurküla, Uko-Pärt"
+    "Pogorelov, Aleksandr",
+    "Räni, Tarvo"
    ],
    "women": [
-    "Rohtla, Krisliin",
-    "Täht, Riina"
+    "Grišel, Alesja",
+    "Mihhailova, Inna",
+    "Tenner, Maia"
    ],
    "other": []
   },
@@ -741,8 +749,8 @@
     "Suurküla, Uko-Pärt"
    ],
    "women": [
-    "Märtin, Monika",
-    "Täht, Ronja"
+    "Rohtla, Krisliin",
+    "Täht, Riina"
    ],
    "other": []
   },
@@ -750,13 +758,13 @@
    "id": 56,
    "name": "Võru",
    "men": [
-    "Aldošin, Harri",
-    "Reiljan, Taavi",
-    "Reiljan, Tanel"
+    "Allmann, Lauri",
+    "Lumi, Margus",
+    "Noor, Hendrik"
    ],
    "women": [
-    "Märtin, Monika",
-    "Täht, Ronja"
+    "Eimann, Heldi",
+    "Nassar, Alicia"
    ],
    "other": []
   },
@@ -782,8 +790,8 @@
     "Vislapuu, Jaanus"
    ],
    "women": [
-    "Kamilova, Sandra",
-    "Talviste, Grete"
+    "Malõšev, Anna",
+    "Poola, Maili"
    ],
    "other": []
   },
@@ -810,8 +818,9 @@
     "Saarenkunnas, Martin"
    ],
    "women": [
-    "Arjasepp, Teele",
-    "Aru, Pirgit"
+    "Mälberg, Kaisa",
+    "Mazurtšak, Melissa",
+    "Oissar, Kerli-Helen"
    ],
    "other": []
   },
@@ -886,6 +895,20 @@
    "id": 66,
    "name": "Tondiraba Sulgpalliklubi III",
    "men": [
+    "Hansumäe, Atko",
+    "Kiil, Tarmo",
+    "Tilk, Tauri"
+   ],
+   "women": [
+    "Kala, Virge",
+    "Sild, Katrin"
+   ],
+   "other": []
+  },
+  {
+   "id": 67,
+   "name": "Tondiraba Sulgpalliklubi",
+   "men": [
     "Aunver, Marek",
     "Loo, Olavi",
     "Sootalu, Kristo"
@@ -894,21 +917,6 @@
     "Härsing-Värk, Maarja",
     "Kallasmäe, Kaja",
     "Vabamäe, Geete"
-   ],
-   "other": []
-  },
-  {
-   "id": 67,
-   "name": "Tondiraba Sulgpalliklubi",
-   "men": [
-    "Joost, Marti",
-    "Roogsoo, Rasmus",
-    "Talts, Mihkel"
-   ],
-   "women": [
-    "Lepp, Kaisa Liis",
-    "Liias, Lumikki",
-    "Vakk, Romili"
    ],
    "other": []
   },
@@ -945,12 +953,14 @@
    "id": 71,
    "name": "Triiton II",
    "men": [
-    "Künnapas, Tanel",
-    "Tammis, Riho"
+    "Käsner, Raul",
+    "Schmidt, Andrei",
+    "Themas, Hugo"
    ],
    "women": [
-    "Kannu, Enelin",
-    "Kivisik, Ave"
+    "Käsner, Kati-Kreet",
+    "Kruus, Carmella Krislin",
+    "Rüütel, Helina"
    ],
    "other": []
   },
@@ -958,13 +968,14 @@
    "id": 72,
    "name": "Pärnu Sulgpalliklubi",
    "men": [
-    "Künnapas, Tanel",
-    "Tammis, Riho"
+    "Käsner, Raul",
+    "Schmidt, Andrei",
+    "Themas, Hugo"
    ],
    "women": [
-    "Anga, Helena",
-    "Puuste, Mirjam",
-    "Tõniste, Renna"
+    "Käsner, Kati-Kreet",
+    "Kruus, Carmella Krislin",
+    "Rüütel, Helina"
    ],
    "other": []
   },
@@ -972,12 +983,14 @@
    "id": 73,
    "name": "Pärnu Sulgpalliklubi",
    "men": [
-    "Künnapas, Tanel",
-    "Tammis, Riho"
+    "Käsner, Raul",
+    "Schmidt, Andrei",
+    "Themas, Hugo"
    ],
    "women": [
-    "Kannu, Enelin",
-    "Kivisik, Ave"
+    "Käsner, Kati-Kreet",
+    "Kruus, Carmella Krislin",
+    "Rüütel, Helina"
    ],
    "other": []
   },
@@ -1000,12 +1013,14 @@
    "id": 76,
    "name": "Tallinna Sulgpallikeskus I",
    "men": [
-    "Elenurm, Enrik",
-    "Kalev, Kaarel"
+    "Reintam, Lennart",
+    "Vallikivi, Art",
+    "Van De Runstraat, Kristjan"
    ],
    "women": [
-    "Aus, Iiris",
-    "Paulus, Emili"
+    "Lehtla, Lili-Marleen",
+    "Mättik, Katariina",
+    "Varres, Eliise"
    ],
    "other": []
   },
@@ -1066,12 +1081,12 @@
    "id": 81,
    "name": "BadMint",
    "men": [
-    "Juhkov, Janis",
-    "Paulus, Aivo"
+    "Kesamaa, Koit",
+    "Lääne, Kuldar"
    ],
    "women": [
-    "Jätsa, Raili",
-    "Kotselainen, Ivika"
+    "Kesamaa, Kristiin",
+    "Milber, Heli"
    ],
    "other": []
   },
@@ -1105,12 +1120,14 @@
    "id": 84,
    "name": "BadMint II",
    "men": [
-    "Kiviste, Rannar",
-    "Roosla, Rando"
+    "Pent, Mihkel",
+    "Piik, Taimar",
+    "Saar, Rait"
    ],
    "women": [
-    "Kadarpik, Lenna Mette",
-    "Tiits, Janete"
+    "Arula, Eili",
+    "Kesamaa, Marge",
+    "Võsu, Maia"
    ],
    "other": []
   },
@@ -1131,12 +1148,12 @@
    "id": 86,
    "name": "Valge Hani II",
    "men": [
-    "Kiviste, Rannar",
-    "Roosla, Rando"
+    "Kadarpik, Kairo",
+    "Miller, Margus"
    ],
    "women": [
-    "Kadarpik, Lenna Mette",
-    "Tiits, Janete"
+    "Roosla, Getri",
+    "Tommingas, Ly"
    ],
    "other": []
   },
@@ -1144,12 +1161,12 @@
    "id": 87,
    "name": "Valge Hani",
    "men": [
-    "Kiviste, Rannar",
-    "Roosla, Rando"
+    "Põhjala, Rainer",
+    "Tamsalu, Andrus"
    ],
    "women": [
-    "Kadarpik, Lenna Mette",
-    "Tiits, Janete"
+    "Põhjala, Kristel",
+    "Trofimova, Tiina"
    ],
    "other": []
   }
@@ -13463,7 +13480,7 @@
      "ev": "XD",
      "h": [
       "Teet Smidt",
-      "Laura Vana"
+      "Ulla Helm"
      ],
      "a": [
       "Mark Kuusk",
@@ -13471,7 +13488,7 @@
      ],
      "hid": [
       178,
-      179
+      180
      ],
      "aid": [
       66,
@@ -32393,8 +32410,8 @@
    "home": "Ulsans II",
    "away": "Võru II",
    "score": [
-    100,
-    89
+    96,
+    100
    ],
    "note": null,
    "court": "Kääriku Spordikeskus",
@@ -32522,12 +32539,12 @@
      ],
      "sets": [
       [
-       20,
-       17
+       16,
+       28
       ]
      ],
      "note": null,
-     "w": 1
+     "w": 2
     }
    ]
   }
