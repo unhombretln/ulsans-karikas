@@ -1,4 +1,4 @@
-// One-off export of the whole tournament for statistics: every team match of all three days
+// One-off export of the whole tournament for statistics (re-run 01.12.2026 after the organisers fixed match 649): every team match of all three days
 // with the five games (players, score, winner), plus each team's registered players.
 // Runs in GitHub Actions (see .github/workflows/export.yml) and writes data/klubide-karikas-2026.json.
 const fs = require('fs');
