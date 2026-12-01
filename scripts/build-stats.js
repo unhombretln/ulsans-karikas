@@ -9,7 +9,7 @@ const EVENTS = ['WS', 'MS', 'WD', 'MD', 'XD'];
 const parts = d => d.split(' – ');
 // Results the tournament site has wrong (reported to the organisers): corrected team score, home first.
 // The games of such a match are left out, their real scores are not known. Keep in sync with FIXES in index.html.
-const FIXES = { 649: [96, 100] }; // Rahvaliiga, match for 9th place: Ulsans II – Võru II
+const FIXES = {}; // e.g. { 649: [96, 100] }; match 649 was fixed on the site on 01.12.2026
 
 const teams = new Map(), players = new Map();
 const matches = [], games = [];
